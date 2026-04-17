@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finanzas DOP</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="spinner"></div>
+  <p>Cargando datos financieros...</p>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark px-3">
+  <span class="navbar-brand neon-text">💱 Finanzas DOP</span>
+  <img src="https://i.pravatar.cc/100" class="profile" data-bs-toggle="modal" data-bs-target="#profileModal">
+</nav>
+
+<!-- CALCULADORA -->
+<div class="container mt-4 text-center">
+  <input type="number" id="amount" class="form-control text-center neon-input" placeholder="Ingrese monto en DOP">
+</div>
+
+<!-- TARJETAS -->
+<div class="container mt-4">
+  <div class="row" id="cards"></div>
+</div>
+
+<!-- MODAL -->
+<div class="modal fade" id="profileModal">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white p-4">
+
+      <div class="text-center">
+        <img src="img/mi-foto.jpg" class="profile-large mb-3">
+
+       <h3 class="neon-text">Crismery Florentino Encarnación</h3>
+<p class="text-info">Estudiante de Desarrollo Web</p>
+
+<p>
+Estudiante apasionado por el desarrollo web, con conocimientos en HTML, CSS,
+JavaScript y consumo de APIs. Interesado en crear aplicaciones modernas
+y funcionales.
+</p>
+
+<p>
+Experiencia en proyectos académicos enfocados en diseño UI/UX,
+programación frontend y uso de herramientas modernas como Vite y Bootstrap.
+</p>
+
+        <div class="tech-stack">
+          <span>React</span><span>Vue</span><span>Laravel</span><span>Python</span>
+          <span>.NET</span><span>SQL</span><span>Power BI</span>
+          <span>ChatGPT</span><span>Claude</span><span>Gemini</span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script type="module" src="main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

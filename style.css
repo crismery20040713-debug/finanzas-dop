@@ -1,0 +1,98 @@
+body {
+  background: black;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* GRID */
+body {
+  background-image: 
+    linear-gradient(#0f0f0f 1px, transparent 1px),
+    linear-gradient(90deg, #0f0f0f 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* LOADER */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid cyan;
+  border-top: 4px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* NEON */
+.neon-text {
+  color: cyan;
+  text-shadow: 0 0 10px cyan, 0 0 20px purple;
+}
+
+/* INPUT */
+.neon-input {
+  background: #111;
+  border: 1px solid cyan;
+  color: white;
+}
+
+/* PERFIL */
+.profile {
+  width: 50px;
+  border-radius: 50%;
+  border: 2px solid cyan;
+  animation: pulse 1.5s infinite;
+}
+
+.profile-large {
+  width: 120px;
+  border-radius: 50%;
+  border: 2px solid purple;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.1); }
+}
+
+/* CARD */
+.card {
+  background: #111;
+  border: 1px solid cyan;
+  box-shadow: 0 0 15px cyan, 0 0 30px purple;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* BANDERA */
+.flag {
+  width: 40px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* TECH */
+.tech-stack span {
+  border: 1px solid purple;
+  padding: 5px 10px;
+  margin: 3px;
+  display: inline-block;
+}
